@@ -8,14 +8,9 @@
 
 ## A Neuro-sama Integration that allows her to play The binding of Isaac: Repentance+
 
-This project uses repentogon's "luadebug" feature to give an Isaac mod full access to the lua standard library, this is in order to send game data that the mod "scrapes" over to the main C++ program.
+One big problem is Neuro not knowing what items do. Luckily, our saving grace is [external item descriptions](https://github.com/wofsauge/External-Item-Descriptions) because it contains an API that the mod can "scrape" for relevant item descriptions.
 
-> [!WARNING]
-> The "luadebug" feature is dangerous, appropriate measures to address and prevent problems will be in the installation instructions when we get there.
-
-Another thing that needs to be addressed is Neuro not knowing what items do. Luckily, our saving grace is [external item descriptions](https://github.com/wofsauge/External-Item-Descriptions) because it contains an API that the mod can "scrape" for relevant item descriptions.
-
-After data is processed and validated by the "integration" it finally makes its way to Neuro if it needs to, otherwise it's stored inside memory to be given whenever needed.
+After data is processed and validated by the "integration" it makes its way to Neuro if it needs to, otherwise it's stored inside memory to be given whenever needed.
 
 As The Binding of Isaac is a game about Items, Information and synergies, this is actually *most* of the game covered! and it will remain a large majority of my focus on this project until I can't avoid the inevitable next feature anymore...
 ## Dodging, Movement and game interaction:
