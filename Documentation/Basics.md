@@ -1,7 +1,5 @@
 # If you see any mistakes or inaccuracies within this documentation, please report it to the discord project thread
 ## This is to show *some* of my "proof of concept" work so far, anything mentioned is subject to complete change later down the line when coding
-> [!IMPORTANT]
-> I do have a more private, technical, in-depth and WAY MORE up-to-date documentation, you may request to see sections of it for your own research purposes, check the [FAQ](https://github.com/Flemble/Neuro-TBOI-Integration/blob/main/Documentation/FAQ.md#how-can-i-see-your-private-documentation-why-is-it-private) for more info.
 ### You may notice things below don't actually TELL you how anything works, due to these features not being implemented yet, I'm unable to tell you how they will work with confidence, but they will be implemented!
 
 ## What the code should do (Neuro isn’t involved):
